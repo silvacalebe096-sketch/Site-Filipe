@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instrumental Music Store | Som Profissional & KZ</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header" class="header-solid">
+        <div class="container header-wrap">
+            <div class="logo">
+                <span class="brand">INSTRUMENTAL</span>
+                <span class="sub-brand">MUSIC STORE</span>
+            </div>
+            
+            <div class="search-container">
+                <input type="text" placeholder="Procurar KZ ZSN Pro, Cabos Santo Ângelo...">
+                <button type="submit">🔍</button>
+            </div>
+
+            <div class="header-actions">
+                <a href="#" class="cart-icon">🛒 <span id="cart-badge">0</span></a>
+                <a href="#" class="wpp-btn">WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text" data-aos="fade-right">
+                    <h1>O Retorno Perfeito para o Seu Palco.</h1>
+                    <p>Revenda Oficial KZ no Vale do Aço. Ouça cada detalhe da sua mixagem com precisão profissional.</p>
+                    <a href="#catalogo" class="btn-primary">Ver Catálogo</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories container">
+            <div class="cat-item" data-aos="zoom-in">
+                <div class="cat-circle">🎧</div>
+                <span>Fones In-Ear</span>
+            </div>
+            <div class="cat-item" data-aos="zoom-in" data-aos-delay="100">
+                <div class="cat-circle">🎸</div>
+                <span>Cabos sob Medida</span>
+            </div>
+            <div class="cat-item" data-aos="zoom-in" data-aos-delay="200">
+                <div class="cat-circle">🔧</div>
+                <span>Manutenção</span>
+            </div>
+            <div class="cat-item" data-aos="zoom-in" data-aos-delay="300">
+                <div class="cat-circle">🥁</div>
+                <span>Bateria Infantil</span>
+            </div>
+        </section>
+
+        <section id="catalogo" class="container showcase">
+            <h2 class="section-title">Nossos Equipamentos</h2>
+            <div class="product-grid">
+                
+                <div class="product-card" data-aos="fade-up">
+                    <div class="p-img-wrapper">
+                        <img src="https://via.placeholder.com/250x250/F4F4F4/121212?text=Fone+KZ+ZSN" alt="Fone KZ" class="zoom-img">
+                    </div>
+                    <div class="p-content">
+                        <h3>Fone KZ ZSN Pro X - Black</h3>
+                        <p>Driver Híbrido com alta fidelidade sonora.</p>
+                        <span class="price">R$ 189,90</span>
+                        <button class="btn-buy" onclick="updateCart()">Comprar via WhatsApp</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="p-img-wrapper">
+                        <img src="https://via.placeholder.com/250x250/F4F4F4/121212?text=Cabo+Santo+Angelo" alt="Cabo" class="zoom-img">
+                    </div>
+                    <div class="p-content">
+                        <h3>Cabo Santo Ângelo Ninja</h3>
+                        <p>Transmissão limpa e resistência de palco.</p>
+                        <span class="price">R$ 85,00</span>
+                        <button class="btn-buy" onclick="updateCart()">Comprar via WhatsApp</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="p-img-wrapper">
+                        <img src="https://via.placeholder.com/250x250/F4F4F4/121212?text=Módulo+BT" alt="Bluetooth" class="zoom-img">
+                    </div>
+                    <div class="p-content">
+                        <h3>Módulo Bluetooth KZ AZ09</h3>
+                        <p>Transforme seu in-ear em wireless premium.</p>
+                        <span class="price">R$ 249,00</span>
+                        <button class="btn-buy" onclick="updateCart()">Comprar via WhatsApp</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="social-proof">
+            <div class="container">
+                <h2 class="section-title text-white">Quem Confia no Nosso Som</h2>
+            </div>
+            
+            <div class="ticker-container">
+                <div class="ticker-track brands">
+                    <span>SANTO ÂNGELO</span> <span>KZ OFFICIAL</span> <span>CSR</span> <span>KZ OFFICIAL</span> <span>SANTO ÂNGELO</span> <span>KZ OFFICIAL</span> <span>CSR</span> <span>KZ OFFICIAL</span>
+                </div>
+            </div>
+
+            <div class="ticker-container">
+                <div class="ticker-track clients" dir="rtl">
+                    <div class="client-photo">MÚSICO 1</div>
+                    <div class="client-photo">MÚSICO 2</div>
+                    <div class="client-photo">MÚSICO 3</div>
+                    <div class="client-photo">MÚSICO 4</div>
+                    <div class="client-photo">MÚSICO 1</div>
+                    <div class="client-photo">MÚSICO 2</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <h3>INSTRUMENTAL</h3>
+                <p>Equipamentos de Áudio e Acessórios Profissionais.</p>
+                <p>CNPJ: 00.000.000/0001-00</p>
+            </div>
+            <div class="footer-contact">
+                <h4>CONTATO</h4>
+                <p>📧 vendas@instrumentalmusic.com.br</p>
+                <p>📸 @instrumentalmusicstore</p>
+                <p>📍 Coronel Fabriciano, MG</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Desenvolvido por KODA Soluções Digitais</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
